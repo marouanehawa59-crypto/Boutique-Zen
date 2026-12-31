@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Boutique Zen</title>
+<style>
+:root{--fond:#eef3f1;--texte:#17332f;--eau:#2f6f66;--galet:#d5e2de;--carte:#fff}
+@media (prefers-color-scheme:dark){:root{--fond:#10211e;--texte:#e6f0ed;--eau:#8fcfc2;--galet:#24443e;--carte:#18302b;color-scheme:dark}}
+*{box-sizing:border-box;margin:0}
+body{font:17px/1.6 system-ui,sans-serif;background:var(--fond);color:var(--texte)}
+main{max-width:900px;margin:auto;padding:24px}
+h1,h2{font-family:Georgia,serif;font-weight:400;line-height:1.15}
+h1{font-size:clamp(2.6rem,9vw,4.5rem)}
+header{padding:56px 0;text-align:center}
+header::after{content:"";display:block;width:120px;height:44px;margin:32px auto 0;border-radius:50%;background:var(--eau)}
+h2{font-size:1.8rem;margin-bottom:20px}
+.produits{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+article{background:var(--carte);border-radius:20px;padding:24px}
+.photo{height:140px;border-radius:14px;background:var(--galet);margin-bottom:16px;display:grid;place-items:center}
+.bouton{display:inline-block;margin-top:14px;padding:10px 22px;border-radius:99px;background:var(--eau);color:var(--fond);text-decoration:none}
+footer{padding:56px 0 24px;text-align:center}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Boutique Zen</h1>
+<p>Des petits objets pour une maison plus calme.</p>
+</header>
+
+<h2>Nos produits</h2>
+<div class="produits">
+<!-- Remplace les noms, les prix et les liens # par les tiens -->
+<article><div class="photo">Ta photo ici</div><h3>Bougie douce</h3><p>Prix à définir</p><a class="bouton" href="#">Commander</a></article>
+<article><div class="photo">Ta photo ici</div><h3>Encens naturel</h3><p>Prix à définir</p><a class="bouton" href="#">Commander</a></article>
+<article><div class="photo">Ta photo ici</div><h3>Coussin de méditation</h3><p>Prix à définir</p><a class="bouton" href="#">Commander</a></article>
+</div>
+
+<footer>Boutique Zen, ouverture bientôt.</footer>
+</main>
+</body>
+</html>
